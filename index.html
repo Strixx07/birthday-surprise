@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday My Wiffyyy ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="music/song.mp3" type="audio/mp3">
+</audio>
+
+<audio id="typingSound" preload="auto">
+    <source src="sounds/typing.mp3" type="audio/mp3">
+</audio>
+
+<div id="hearts"></div>
+
+<section id="startScreen">
+
+    <div class="welcome-card">
+
+        <h1>❤️ Happy Birthday ❤️</h1>
+
+        <h2>My Wiffyyy</h2>
+
+        <p>
+            I made something very special,<br>
+            only for the most precious person in my life...
+        </p>
+
+        <button id="startBtn">
+            Open Your Surprise 🎁
+        </button>
+
+    </div>
+
+</section>
+
+<section id="loadingScreen" style="display:none;">
+
+    <div class="loading-card">
+
+        <h1>Loading Our Memories ❤️</h1>
+
+        <div id="loadingDate">
+            16 • 08 • 2026
+        </div>
+
+        <div class="loading-photos">
+
+            <img src="images/photo1.jpg" alt="">
+            <img src="images/photo2.jpg" alt="">
+            <img src="images/photo3.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="passwordPage" style="display:none;">
+
+<div class="password-card">
+
+<h1>🔐 Secret Entrance</h1>
+
+<p>
+Only My Wiffyyy knows the secret password ❤️
+</p>
+
+<input
+type="password"
+id="passwordInput"
+placeholder="Enter Password">
+
+<button id="passwordBtn">
+Unlock ❤️
+</button>
+
+<p id="passwordMsg"></p>
+
+</div>
+
+</section>
+
+<section id="envelopePage" style="display:none;">
+
+<div class="envelope-wrapper">
+
+<h1 class="envelope-title">
+A Special Birthday Letter ❤️
+</h1>
+
+<p class="envelope-subtitle">
+For The Most Precious Person In My Life
+</p>
+
+<div id="birthdayCard">
+
+<div class="card-header">
+
+<h2>Happy Birthday 🎂</h2>
+
+<p>My Wiffyyy ❤️</p>
+
+</div>
+
+<div id="envelope">
+
+<div class="envelope-back"></div>
+
+<div class="envelope-letter">
+
+<h3>💌</h3>
+
+<p>Open Me</p>
+
+</div>
+
+<div class="envelope-front"></div>
+
+<div class="envelope-flap"></div>
+
+<div class="wax-seal">
+❤️
+</div>
+
+</div>
+
+<p class="click-text">
+Click Twice To Open ✨
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="letterPage" style="display:none;">
+
+<div class="letter-container">
+
+<div class="love-letter">
+
+<h1>💌 My Dearest Wiffyyy</h1>
+
+<div id="letterText"></div>
+
+<p id="continueText">
+    Our Journey Doesn't End Here... ❤️
+</p>
+
+<button id="nextBtn">
+Next ❤️
+</button>
+
+</div>
+
+<div class="photo-strip">
+
+<div class="photo-card">
+<img src="images/side5.jpg">
+<p>Our Smile ❤️</p>
+</div>
+
+<div class="photo-card">
+<img src="images/side6.jpg">
+<p>My Favourite 🥹</p>
+</div>
+
+<div class="photo-card">
+<img src="images/side7.jpg">
+<p>Forever Us 💕</p>
+</div>
+
+<div class="photo-card">
+<img src="images/side8.jpg">
+<p>Endless Love ❤️</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- =============================== -->
+<!-- PREMIUM PHOTO GALLERY -->
+<!-- =============================== -->
+
+<section id="galleryPage" style="display:none;">
+
+<div class="gallery-container">
+
+    <h1 class="gallery-title">
+        ❤️ Our Beautiful Memories ❤️
+    </h1>
+
+    <div class="gallery-card">
+
+        <button class="gallery-btn left" id="prevPhoto">
+            ❮
+        </button>
+
+        <div class="main-photo-box">
+
+            <img id="galleryImage" src="">
+
+            <p id="galleryCaption">
+                Our Beautiful Memory ❤️
+            </p>
+
+        </div>
+
+        <button class="gallery-btn right" id="nextPhoto">
+            ❯
+        </button>
+
+    </div>
+
+
+    <div id="photoCount">
+        1 / 8
+    </div>
+
+
+    <button id="continueGallery">
+        Continue Our Journey ❤️
+    </button>
+
+
+</div>
+
+</section>
+
+<!-- =============================== -->
+<!-- MEMORY TIMELINE -->
+<!-- =============================== -->
+
+<section id="timelinePage" style="display:none;">
+
+<div class="timeline-container">
+
+<h1 class="timeline-title">
+❤️ Our Journey ❤️
+</h1>
+
+
+<div class="timeline">
+
+
+<div class="timeline-card">
+
+<h2>✨ The Beginning</h2>
+
+<p>
+Every beautiful story has a beginning...
+and ours became one of my favourite memories ❤️
+  the day when i saw you in uniform i said to my self only you are the only girl who will be mine forever ❤️ 
+</p>
+
+</div>
+
+
+
+<div class="timeline-card">
+
+<h2>💬 Beautiful Conversations</h2>
+
+<p>
+Those small talks, little moments and endless conversations
+slowly became something very special 💖
+the conversations in fear in shyness i still remebr those things my heart beats start rises and the conversations between classes hyy.
+</p>
+
+</div>
+
+
+
+<div class="timeline-card">
+
+<h2>❤️ Special Moments</h2>
+
+<p>
+Some memories are not just moments,
+they become a part of the heart forever 🧿
+you are my permanent life time memory and vanrabule part of my life for decads my everything
+</p>
+
+</div>
+
+
+
+<div class="timeline-card">
+
+<h2>♾️ Forever Us</h2>
+
+<p>
+A new chapter, new memories and many more smiles ahead ❤️
+</p>
+
+</div>
+
+
+</div>
+
+<button id="finalSurpriseBtn">
+
+    Continue To Final Surprise ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =============================== -->
+<!-- PHASE 8 PART 1 - FINAL CHAPTER -->
+<!-- =============================== -->
+
+<section id="finalChapterPage" style="display:none;">
+
+<div class="final-chapter-container">
+
+
+    <h1 class="final-title">
+        ✨ One Last Surprise ✨
+    </h1>
+
+
+    <div class="final-card">
+
+
+        <p>
+            The journey doesn't end here... ❤️
+        </p>
+
+
+        <p>
+            Because every beautiful memory
+            deserves a beautiful celebration. ✨
+        </p>
+
+
+        <p>
+            And today is all about you,
+            my special person. ❤️
+        </p>
+
+
+    </div>
+
+
+    <button id="startCelebrationBtn">
+        Start The Celebration 🎂
+    </button>
+
+
+</div>
+
+</section>
+
+<!-- =============================== -->
+<!-- PHASE 8 - PREMIUM CELEBRATION -->
+<!-- =============================== -->
+
+<section id="celebrationPage" style="display:none;">
+
+<div class="celebration-wrapper">
+
+
+    <h1 class="celebration-title">
+        🎂 Birthday Celebration 🎂
+    </h1>
+
+
+    <div class="cake-stage" id="cakeStage">
+
+
+        <div class="cake-glow"></div>
+
+
+        <div class="cake">
+
+    <img src="images/assets/cake.png" alt="Birthday Cake" id="birthdayCake">
+
+</div>
+
+
+    </div>
+
+
+    <div id="birthdayMessage">
+
+        ❤️ Happy Birthday Miss Cutee ❤️
+        <br>
+        ✨ May your smile always shine ✨
+
+    </div>
+
+<button id="giftBtn">
+🎁 A Little Surprise For You ✨
+</button>
+
+</div>
+
+</section>
+
+<!-- FINAL GIFT PAGE -->
+
+<!-- =============================== -->
+<!-- FINAL GIFT PAGE -->
+<!-- =============================== -->
+
+
+<!-- =============================== -->
+<!-- PREMIUM FINAL GIFT REVEAL -->
+<!-- =============================== -->
+
+<section id="giftPage" style="display:none;">
+
+<div class="gift-wrapper">
+
+<h1 class="gift-title">
+🎁 A Little Surprise ✨
+</h1>
+
+<div class="gift-scene">
+
+    <!-- SECRET MESSAGE REVEAL -->
+    <div class="gift-reveal" id="giftReveal">
+
+        <div class="reveal-card">
+
+            <h2>💌 A Secret Message For You</h2>
+
+            <p>Gift Reveals When We Meet ❤️</p>
+
+            <div class="reveal-emojis">
+                😁👻😜
+            </div>
+
+        </div>
+
+    </div>
+
+<img
+src="images/assets/gift.png"
+id="giftBox"
+class="gift-image"
+alt="Gift">
+
+</div>
+
+<button id="giftStartBtn">
+✨ Open Your Surprise
+</button>
+
+</div>
+
+</section>
+
+<div class="flash" id="flash"></div>
+
+</body>
+
+<div id="floating-hearts"></div>
+
+<script src="script.js"></script>
+
+</html>
